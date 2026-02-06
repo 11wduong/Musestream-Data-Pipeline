@@ -1,0 +1,6 @@
+.env
+Terraform Files/terraform.tfvars
+Terraform Files/.terraform/
+Terraform Files/.terraform.lock.hcl
+Terraform Files/*.tfstate
+Terraform Files/*.tfstate.backup

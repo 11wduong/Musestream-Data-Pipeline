@@ -1,0 +1,13 @@
+altair
+boto3
+ipykernel
+pandas
+psycopg2
+pylint
+pytest
+python-dotenv
+
+vl-convert-python
+dataframe_image
+
+confluent_kafka

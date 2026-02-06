@@ -1,0 +1,7 @@
+EXHIBITION_NAME,EXHIBITION_ID,DEPARTMENT,START_DATE,DESCRIPTION,floor_id
+Cetacean Sensations,EXH_03,Zoology,2019-07-01,Whales: from ancient myth to critically endangered.,1
+The Crenshaw Collection,EXH_02,Zoology,2021-03-03,"An exhibition of 18th Century watercolours, mostly focused on South American wildlife.",2
+Thunder Lizards,EXH_05,Paleontology,2023-02-01,How new research is making scientists rethink what dinosaurs really looked like.,1
+Adaptation,EXH_01,Entomology,2019-07-01,How insect evolution has kept pace with an industrialised world,4
+Measureless to Man,EXH_00,Geology,2021-08-23,An immersive 3D experience: delve deep into a previously-inaccessible cave system.,1
+Our Polluted World,EXH_04,Ecology,2021-05-12,A hard-hitting exploration of humanity's impact on the environment.,3

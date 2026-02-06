@@ -1,0 +1,6 @@
+pytest
+pylint
+confluent-kafka
+python-dotenv
+psycopg2-binary
+python-dotenv
